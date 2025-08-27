@@ -4,7 +4,7 @@ using namespace std;
 
 /* Revisado por:
    1. Ernesto Cuadros-Vargas
-  
+   2. Breimer Palacios-Sinche
 */
 
 int main(){
